@@ -1,6 +1,7 @@
 # 🫚 Gember Event sourcing
 [![Build Status](https://github.com/GemberPHP/event-sourcing/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/GemberPHP/event-sourcing/actions/workflows/test.yaml)
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](LICENSE)
+[![Downloads](https://img.shields.io/packagist/dt/gember/event-sourcing?style=flat&color=4bc61d)](https://packagist.org/packages/gember/event-sourcing)
 [![PHP Version](https://img.shields.io/badge/php-%5E8.3-8892BF.svg?style=flat)](http://www.php.net)
 
 _Use case driven EventSourcing - Let go of the Aggregate with the Dynamic Consistency Boundary (DCB) pattern._
